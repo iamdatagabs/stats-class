@@ -1,7 +1,7 @@
 /* A Meta é o Método — Morgenstern Passos
-   Adicione os links reais dos formulários abaixo antes da publicação. */
+   Links dos formulários de inscrição. */
 const FORM_LINKS = {
-  estatistica: "",
+  estatistica: "https://script.google.com/macros/s/AKfycbyLQFQSVKYdMJxpqBrjvXqlZsTRn0RAL15m4tEqmdT6YJyColAgYOotRAp8urY1LKAU/exec",
   probabilidade: "",
   prato: ""
 };
